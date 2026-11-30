@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
-    "tag": "v1.0.0",
-    "released_at": "2026-11-30T12:18:26Z",
+    "version": "1.1.0",
+    "tag": "v1.1.0",
+    "released_at": "2026-11-30T13:25:10Z",
     "min_php": "8.0.0",
-    "changelog": "Rilis awal Arusva v1.0.0 (Security hardened, DB integrity, White Label, One-Click Remote Update System)",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.0.0/arusva-update-v1.0.0.zip",
-    "package_sha256": "4115d8850ccd8278684b31e96dc33048ae495bf481b7bb75ea0ba404d94bdce5",
-    "package_size": 293889,
-    "manifest_sha256": "073e4e1418269daceaa1fd9cdcdca3d54a90380d75d5f3b7784420778251040c",
+    "changelog": "- feat(ui): Arusva v1.1.0 Crisp Modern UI/UX upgrade, design system, semantic colors, and unified modals",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.1.0/arusva-update-v1.1.0.zip",
+    "package_sha256": "f292013bbc63d62efa4bbc230c3e2de28cfbbf21494efec6f69e5391e92ea9f5",
+    "package_size": 298623,
+    "manifest_sha256": "def800803c7f20071da87d9f112f4640c61e30820b6fe05cbfd6989feb7efd98",
     "signature_method": "Ed25519"
 }
