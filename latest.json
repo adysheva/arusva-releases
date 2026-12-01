@@ -1,12 +1,12 @@
 {
-    "version": "1.2.0",
-    "tag": "v1.2.0",
-    "released_at": "2026-12-01T00:24:11Z",
+    "version": "1.3.0",
+    "tag": "v1.3.0",
+    "released_at": "2026-12-01T00:40:43Z",
     "min_php": "8.0.0",
-    "changelog": "- feat(release): Arusva v1.2.0 \u2014 Web Installation Wizard, Unified Compact Modal, & P0+P1 Role/Security Audit Fixes\n- fix(ci): harden release workflow, add Ed25519 verify & non-destructive workflow_dispatch check",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.2.0/arusva-update-v1.2.0.zip",
-    "package_sha256": "f8e601d92c54aca535dd68098da7f990db5b9c9eec800ea9cd889e84a52dfedb",
-    "package_size": 322902,
-    "manifest_sha256": "72c2ffe6d037b9aee4cf81a863b0cb366aaa135dbf75e998b36fa161205844f9",
+    "changelog": "- feat(release): Arusva v1.3.0 \u2014 Progressive Web App (PWA), Smooth Anti-Flicker Navigation, & Day/Night Theme Toggle",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.3.0/arusva-update-v1.3.0.zip",
+    "package_sha256": "77b7a5f46bbb107a4729259d1937d4c60298016dc05585373f3ff2b7e1dd8f08",
+    "package_size": 340104,
+    "manifest_sha256": "c0b73ba10c1e720d0109aa70aaf5671f7e2a03b6889f443a97248e477ffd3527",
     "signature_method": "Ed25519"
 }
