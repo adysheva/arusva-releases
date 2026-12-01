@@ -1,12 +1,12 @@
 {
-    "version": "1.4.0",
-    "tag": "v1.4.0",
-    "released_at": "2026-12-01T01:25:32Z",
+    "version": "1.5.0",
+    "tag": "v1.5.0",
+    "released_at": "2026-12-01T01:35:20Z",
     "min_php": "8.0.0",
-    "changelog": "- release: v1.4.0 \u2014 AI Stabilization (P0+P1+P2) & In-App Documentation Help Center",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.4.0/arusva-update-v1.4.0.zip",
-    "package_sha256": "f5e8205ad2244d881fad3b85a021d6522a915bf5f3997d07fb62a7843664b81c",
-    "package_size": 376703,
-    "manifest_sha256": "2ef6703fc62d8c51f2c838b7a1b7cf1a03937d80a51df96daa301d426b53d58d",
+    "changelog": "- release: v1.5.0 \u2014 Centralized Owner Impersonation for Super Agency, Agency & User",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.5.0/arusva-update-v1.5.0.zip",
+    "package_sha256": "9fa570991cca0178e3f584cc75ee05ad9d40700f79ed2ac108da47e464ec1b45",
+    "package_size": 380367,
+    "manifest_sha256": "389260c369018706606655bcfa7cf1beb5f0e028fd9c546a9a77980dfc9a7f70",
     "signature_method": "Ed25519"
 }
