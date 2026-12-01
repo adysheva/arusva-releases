@@ -1,12 +1,12 @@
 {
-    "version": "1.5.0",
-    "tag": "v1.5.0",
-    "released_at": "2026-12-01T01:35:20Z",
+    "version": "1.6.0",
+    "tag": "v1.6.0",
+    "released_at": "2026-12-01T04:56:57Z",
     "min_php": "8.0.0",
-    "changelog": "- release: v1.5.0 \u2014 Centralized Owner Impersonation for Super Agency, Agency & User",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.5.0/arusva-update-v1.5.0.zip",
-    "package_sha256": "9fa570991cca0178e3f584cc75ee05ad9d40700f79ed2ac108da47e464ec1b45",
-    "package_size": 380367,
-    "manifest_sha256": "389260c369018706606655bcfa7cf1beb5f0e028fd9c546a9a77980dfc9a7f70",
+    "changelog": "- release: v1.6.0 \u2014 Compact Sticky Topbar & Non-Destructive System QA Diagnostics",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.6.0/arusva-update-v1.6.0.zip",
+    "package_sha256": "885837ea9268681c77d232fc5575d2b7aba8438d5da1f111126690ca084dcdb5",
+    "package_size": 390990,
+    "manifest_sha256": "8d1d6de386f2bdeb0dd80f63c2cd7cb5635a663168cd2c4f7e06858077c66e3f",
     "signature_method": "Ed25519"
 }
