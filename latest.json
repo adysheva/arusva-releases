@@ -1,12 +1,12 @@
 {
-    "version": "1.9.0",
-    "tag": "v1.9.0",
-    "released_at": "2026-12-01T06:16:26Z",
+    "version": "1.9.1",
+    "tag": "v1.9.1",
+    "released_at": "2026-12-01T06:54:24Z",
     "min_php": "8.0.0",
-    "changelog": "- release: v1.9.0 \u2014 Premium SaaS Homepage, Dynamic White-Label Branding, Homepage Settings & Two-Line Gradient Hero Headline",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.9.0/arusva-update-v1.9.0.zip",
-    "package_sha256": "a4be6e15028e07b931c3614ba27c8eab167c74256d115652c5888f41d7342318",
-    "package_size": 423698,
-    "manifest_sha256": "aba5d6f821b1539a99a0cbf7833f542a1c25f8684b77df20f661911ca867ef4b",
+    "changelog": "- release: v1.9.1 \u2014 Premium SaaS Landing Footer with Full Rebrand App / White-Label Integration",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.9.1/arusva-update-v1.9.1.zip",
+    "package_sha256": "4e7dcac74d6ce5df926504c5d57f2cd7dbf9a7eb5cb2f4ba82b9ede7c8210306",
+    "package_size": 427143,
+    "manifest_sha256": "08d3e17cd9d765986124bc446a762ca0b6d1f18010f83a9e0d835f038169952d",
     "signature_method": "Ed25519"
 }
