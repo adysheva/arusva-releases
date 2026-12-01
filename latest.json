@@ -1,12 +1,12 @@
 {
-    "version": "1.9.1",
-    "tag": "v1.9.1",
-    "released_at": "2026-12-01T06:54:24Z",
+    "version": "1.9.2",
+    "tag": "v1.9.2",
+    "released_at": "2026-12-01T07:10:49Z",
     "min_php": "8.0.0",
-    "changelog": "- release: v1.9.1 \u2014 Premium SaaS Landing Footer with Full Rebrand App / White-Label Integration",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.9.1/arusva-update-v1.9.1.zip",
-    "package_sha256": "4e7dcac74d6ce5df926504c5d57f2cd7dbf9a7eb5cb2f4ba82b9ede7c8210306",
-    "package_size": 427143,
-    "manifest_sha256": "08d3e17cd9d765986124bc446a762ca0b6d1f18010f83a9e0d835f038169952d",
+    "changelog": "- release: v1.9.2 \u2014 Zero-Config Nginx/CloudPanel Clean URL Front-Controller & Root-Relative Asset Paths",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.9.2/arusva-update-v1.9.2.zip",
+    "package_sha256": "ca53bdf2055b0c78858e543d7cce76ed380dc390f2b28f7ce803b3539de66d95",
+    "package_size": 428676,
+    "manifest_sha256": "c910a9df358337e4689b7778b659bfd05f0867a36b9bb504b24a592e55c6c12c",
     "signature_method": "Ed25519"
 }
