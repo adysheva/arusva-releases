@@ -1,12 +1,12 @@
 {
-    "version": "1.1.0",
-    "tag": "v1.1.0",
-    "released_at": "2026-11-30T13:25:10Z",
+    "version": "1.2.0",
+    "tag": "v1.2.0",
+    "released_at": "2026-12-01T00:24:11Z",
     "min_php": "8.0.0",
-    "changelog": "- feat(ui): Arusva v1.1.0 Crisp Modern UI/UX upgrade, design system, semantic colors, and unified modals",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.1.0/arusva-update-v1.1.0.zip",
-    "package_sha256": "f292013bbc63d62efa4bbc230c3e2de28cfbbf21494efec6f69e5391e92ea9f5",
-    "package_size": 298623,
-    "manifest_sha256": "def800803c7f20071da87d9f112f4640c61e30820b6fe05cbfd6989feb7efd98",
+    "changelog": "- feat(release): Arusva v1.2.0 \u2014 Web Installation Wizard, Unified Compact Modal, & P0+P1 Role/Security Audit Fixes\n- fix(ci): harden release workflow, add Ed25519 verify & non-destructive workflow_dispatch check",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.2.0/arusva-update-v1.2.0.zip",
+    "package_sha256": "f8e601d92c54aca535dd68098da7f990db5b9c9eec800ea9cd889e84a52dfedb",
+    "package_size": 322902,
+    "manifest_sha256": "72c2ffe6d037b9aee4cf81a863b0cb366aaa135dbf75e998b36fa161205844f9",
     "signature_method": "Ed25519"
 }
