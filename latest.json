@@ -1,12 +1,12 @@
 {
-    "version": "1.8.0",
-    "tag": "v1.8.0",
-    "released_at": "2026-12-01T05:49:49Z",
+    "version": "1.9.0",
+    "tag": "v1.9.0",
+    "released_at": "2026-12-01T06:16:26Z",
     "min_php": "8.0.0",
-    "changelog": "- release: v1.8.0 \u2014 Clean URLs across all dashboards & clean schema AUTO_INCREMENT",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.8.0/arusva-update-v1.8.0.zip",
-    "package_sha256": "1a6253f87b073c6452eb8cbda8c0be151f369ee7f65e629860096b628ad02142",
-    "package_size": 413502,
-    "manifest_sha256": "b6d98c15e7510608f37b9242a530e3256193afbf3aa06d087ba26004ce507cf0",
+    "changelog": "- release: v1.9.0 \u2014 Premium SaaS Homepage, Dynamic White-Label Branding, Homepage Settings & Two-Line Gradient Hero Headline",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.9.0/arusva-update-v1.9.0.zip",
+    "package_sha256": "a4be6e15028e07b931c3614ba27c8eab167c74256d115652c5888f41d7342318",
+    "package_size": 423698,
+    "manifest_sha256": "aba5d6f821b1539a99a0cbf7833f542a1c25f8684b77df20f661911ca867ef4b",
     "signature_method": "Ed25519"
 }
