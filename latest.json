@@ -1,12 +1,12 @@
 {
-    "version": "1.6.0",
-    "tag": "v1.6.0",
-    "released_at": "2026-12-01T04:56:57Z",
+    "version": "1.7.0",
+    "tag": "v1.7.0",
+    "released_at": "2026-12-01T05:34:51Z",
     "min_php": "8.0.0",
-    "changelog": "- release: v1.6.0 \u2014 Compact Sticky Topbar & Non-Destructive System QA Diagnostics",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.6.0/arusva-update-v1.6.0.zip",
-    "package_sha256": "885837ea9268681c77d232fc5575d2b7aba8438d5da1f111126690ca084dcdb5",
-    "package_size": 390990,
-    "manifest_sha256": "8d1d6de386f2bdeb0dd80f63c2cd7cb5635a663168cd2c4f7e06858077c66e3f",
+    "changelog": "- release: v1.7.0 \u2014 Commercial Polish (Static Tailwind CSS, Local Avatars, User Audit, Registration Links & Sticky Footer)",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.7.0/arusva-update-v1.7.0.zip",
+    "package_sha256": "d86ad2d3a6be1851b6f4f126b4b75a7ad1146def0e0e626fbd799117561df722",
+    "package_size": 413601,
+    "manifest_sha256": "73cb9f014ef2d5b81d7b171a177e69ab18a01eaf85f2c28f23dc9fc408dc96bf",
     "signature_method": "Ed25519"
 }
