@@ -1,12 +1,12 @@
 {
-    "version": "1.9.2",
-    "tag": "v1.9.2",
-    "released_at": "2026-12-01T07:10:49Z",
+    "version": "1.9.3",
+    "tag": "v1.9.3",
+    "released_at": "2026-12-05T03:58:37Z",
     "min_php": "8.0.0",
-    "changelog": "- release: v1.9.2 \u2014 Zero-Config Nginx/CloudPanel Clean URL Front-Controller & Root-Relative Asset Paths",
-    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.9.2/arusva-update-v1.9.2.zip",
-    "package_sha256": "ca53bdf2055b0c78858e543d7cce76ed380dc390f2b28f7ce803b3539de66d95",
-    "package_size": 428676,
-    "manifest_sha256": "c910a9df358337e4689b7778b659bfd05f0867a36b9bb504b24a592e55c6c12c",
+    "changelog": "- release: v1.9.3 \u2014 Pembersihan Branding (Sellmora \u2192 Arusva) & Migration Default\n- chore(branding): bersihkan sisa nama lama \"Sellmora\" ke \"Arusva\"",
+    "package_url": "https://github.com/adysheva/arusva-releases/releases/download/v1.9.3/arusva-update-v1.9.3.zip",
+    "package_sha256": "495a055ec4958f3a17453b8bec775407f0b09894240431d23274fa8354df2b86",
+    "package_size": 434297,
+    "manifest_sha256": "40b13eb109a8fe113ad3ccc175da4b873620e4a0fed1908c999b02115fe749ba",
     "signature_method": "Ed25519"
 }
